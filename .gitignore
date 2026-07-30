@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+municipal_demo.db
+test_demo.db
+storage/
+frontend/node_modules/
+frontend/dist/
+.env
+frontend/.env
+frontend/.env.local
+npm-debug.log*
